@@ -34,7 +34,7 @@ content-type = "text/markdown"
 [project.optional-dependencies]
 dev = [
     "germania==1.32.0",
-    "utilotest==1.0.4",
+    "utilotest==1.0.5",
 ]
 
 [project.urls]
